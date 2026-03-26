@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskMaster Pro - Tâches</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="components.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">TaskMaster Pro</div>
+        <nav class="nav">
+            <a href="index.html" class="nav-link">Accueil</a>
+            <a href="dashboard.html" class="nav-link">Dashboard</a>
+            <a href="tasks.html" class="nav-link active">Tâches</a>
+            <a href="calendar.html" class="nav-link">Calendrier</a>
+            <a href="settings.html" class="nav-link">Paramètres</a>
+            <a href="about.html" class="nav-link">À propos</a>
+        </nav>
+        <button class="menu-toggle" id="menuToggle">☰</button>
+    </header>
+
+    <main class="tasks-page">
+        <section class="add-task-section">
+            <h2>Ajouter une Nouvelle Tâche</h2>
+            <form id="addTaskForm" class="task-form">
+                <input type="text" id="taskTitle" placeholder="Titre de la tâche" required>
+                <textarea id="taskDesc" placeholder="Description" rows="3"></textarea>
+                <select id="taskPriority">
+                    <option value="low">Faible</option>
+                    <option value="medium">Moyenne</option>
+                    <option value="high">Élevée</option>
+                </select>
+                <input type="date" id="taskDueDate">
+                <button type="submit" class="btn-primary">Ajouter Tâche</button>
+            </form>
+        </section>
+
+        <section class="filter-section">
+            <h2>Filtrer les Tâches</h2>
+            <div class="filters">
+                <select id="filterPriority">
+                    <option value="all">Toutes Priorités</option>
+                    <option value="high">Élevée</option>
+                    <option value="medium">Moyenne</option>
+                    <option value="low">Faible</option>
+                </select>
+                <select id="filterStatus">
+                    <option value="all">Tous Statuts</option>
+                    <option value="pending">En Attente</option>
+                    <option value="completed">Terminée</option>
+                </select>
+                <button id="clearFilters" class="btn-secondary">Effacer Filtres</button>
+            </div>
+        </section>
+
+        <section class="tasks-list-section">
+            <h2>Liste des Tâches</h2>
+            <ul id="tasksList" class="task-list">
+                <!-- Tâches dynamiques ici -->
+            </ul>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-info">
+                <p>&copy; 2026 TaskMaster Pro. Tous droits réservés.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#" class="footer-link">Politique de confidentialité</a>
+                <a href="#" class="footer-link">Conditions d'utilisation</a>
+                <a href="#" class="footer-link">Support</a>
+                <a href="about.html" class="footer-link">À propos</a>
+            </div>
+            <div class="footer-social">
+                <a href="#" title="Facebook">📘</a>
+                <a href="#" title="Twitter">🐦</a>
+                <a href="#" title="LinkedIn">💼</a>
+                <a href="#" title="GitHub">💻</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+    <script src="utils.js"></script>
+</body>
+</html>

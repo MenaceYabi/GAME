@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskMaster Pro - À Propos</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="components.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">TaskMaster Pro</div>
+        <nav class="nav">
+            <a href="index.html" class="nav-link">Accueil</a>
+            <a href="dashboard.html" class="nav-link">Dashboard</a>
+            <a href="tasks.html" class="nav-link">Tâches</a>
+            <a href="calendar.html" class="nav-link">Calendrier</a>
+            <a href="settings.html" class="nav-link">Paramètres</a>
+            <a href="about.html" class="nav-link active">À propos</a>
+        </nav>
+        <button class="menu-toggle" id="menuToggle">☰</button>
+    </header>
+
+    <main class="about-page">
+        <section class="about-hero">
+            <h1>À Propos de TaskMaster Pro</h1>
+            <p>Une application moderne pour gérer vos tâches efficacement.</p>
+        </section>
+
+        <section class="features-section">
+            <h2>Fonctionnalités Clés</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">📋</div>
+                    <h3>Gestion des Tâches</h3>
+                    <p>Ajoutez, modifiez et organisez vos tâches avec priorités et catégories.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📅</div>
+                    <h3>Calendrier Intégré</h3>
+                    <p>Visualisez vos tâches dans un calendrier mensuel avec drag-and-drop.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Statistiques</h3>
+                    <p>Suivez votre productivité avec des graphiques visuels.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌤️</div>
+                    <h3>Météo</h3>
+                    <p>Intégrez la météo pour des rappels contextuels.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="tech-section">
+            <h2>Technologies Utilisées</h2>
+            <ul class="tech-list">
+                <li>HTML5, CSS3, JavaScript ES6+</li>
+                <li>Canvas API pour les graphiques</li>
+                <li>LocalStorage pour la persistance</li>
+                <li>Fetch API pour les appels externes</li>
+                <li>Responsive Design avec Flexbox/Grid</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-info">
+                <p>&copy; 2026 TaskMaster Pro. Tous droits réservés.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#" class="footer-link">Politique de confidentialité</a>
+                <a href="#" class="footer-link">Conditions d'utilisation</a>
+                <a href="#" class="footer-link">Support</a>
+                <a href="about.html" class="footer-link">À propos</a>
+            </div>
+            <div class="footer-social">
+                <a href="#" title="Facebook">📘</a>
+                <a href="#" title="Twitter">🐦</a>
+                <a href="#" title="LinkedIn">💼</a>
+                <a href="#" title="GitHub">💻</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+    <script src="utils.js"></script>
+</body>
+</html>

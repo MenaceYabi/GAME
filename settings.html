@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskMaster Pro - Paramètres</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="components.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">TaskMaster Pro</div>
+        <nav class="nav">
+            <a href="index.html" class="nav-link">Accueil</a>
+            <a href="dashboard.html" class="nav-link">Dashboard</a>
+            <a href="tasks.html" class="nav-link">Tâches</a>
+            <a href="calendar.html" class="nav-link">Calendrier</a>
+            <a href="settings.html" class="nav-link active">Paramètres</a>
+            <a href="about.html" class="nav-link">À propos</a>
+        </nav>
+        <button class="menu-toggle" id="menuToggle">☰</button>
+    </header>
+
+    <main class="settings-page">
+        <section class="settings-section">
+            <h2>Paramètres Généraux</h2>
+            <form id="settingsForm" class="settings-form">
+                <div class="setting-item">
+                    <label for="theme">Thème</label>
+                    <select id="theme">
+                        <option value="light">Clair</option>
+                        <option value="dark">Sombre</option>
+                        <option value="auto">Automatique</option>
+                    </select>
+                </div>
+                <div class="setting-item">
+                    <label for="notifications">Notifications</label>
+                    <input type="checkbox" id="notifications" checked>
+                </div>
+                <div class="setting-item">
+                    <label for="autoSave">Sauvegarde Automatique</label>
+                    <input type="checkbox" id="autoSave" checked>
+                </div>
+                <div class="setting-item">
+                    <label for="soundAlerts">Alertes Sonores</label>
+                    <input type="checkbox" id="soundAlerts">
+                </div>
+                <button type="submit" class="btn-primary">Sauvegarder</button>
+            </form>
+        </section>
+
+        <section class="data-section">
+            <h2>Gestion des Données</h2>
+            <button id="exportData" class="btn-secondary">Exporter Données</button>
+            <button id="importData" class="btn-secondary">Importer Données</button>
+            <button id="clearData" class="btn-danger">Effacer Toutes les Données</button>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-info">
+                <p>&copy; 2026 TaskMaster Pro. Tous droits réservés.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#" class="footer-link">Politique de confidentialité</a>
+                <a href="#" class="footer-link">Conditions d'utilisation</a>
+                <a href="#" class="footer-link">Support</a>
+                <a href="about.html" class="footer-link">À propos</a>
+            </div>
+            <div class="footer-social">
+                <a href="#" title="Facebook">📘</a>
+                <a href="#" title="Twitter">🐦</a>
+                <a href="#" title="LinkedIn">💼</a>
+                <a href="#" title="GitHub">💻</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+    <script src="utils.js"></script>
+</body>
+</html>

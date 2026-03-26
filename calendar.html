@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskMaster Pro - Calendrier</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="components.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">TaskMaster Pro</div>
+        <nav class="nav">
+            <a href="index.html" class="nav-link">Accueil</a>
+            <a href="dashboard.html" class="nav-link">Dashboard</a>
+            <a href="tasks.html" class="nav-link">Tâches</a>
+            <a href="calendar.html" class="nav-link active">Calendrier</a>
+            <a href="settings.html" class="nav-link">Paramètres</a>
+            <a href="about.html" class="nav-link">À propos</a>
+        </nav>
+        <button class="menu-toggle" id="menuToggle">☰</button>
+    </header>
+
+    <main class="calendar-page">
+        <section class="calendar-controls">
+            <button id="prevMonth" class="btn-secondary">Précédent</button>
+            <h2 id="currentMonth">Mars 2026</h2>
+            <button id="nextMonth" class="btn-secondary">Suivant</button>
+        </section>
+
+        <section class="calendar-section">
+            <div class="calendar-grid" id="calendarGrid">
+                <!-- Jours du calendrier générés dynamiquement -->
+            </div>
+        </section>
+
+        <section class="day-details">
+            <h2>Détails du Jour</h2>
+            <div id="dayDetails">
+                <p>Sélectionnez un jour pour voir les tâches.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-info">
+                <p>&copy; 2026 TaskMaster Pro. Tous droits réservés.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#" class="footer-link">Politique de confidentialité</a>
+                <a href="#" class="footer-link">Conditions d'utilisation</a>
+                <a href="#" class="footer-link">Support</a>
+                <a href="about.html" class="footer-link">À propos</a>
+            </div>
+            <div class="footer-social">
+                <a href="#" title="Facebook">📘</a>
+                <a href="#" title="Twitter">🐦</a>
+                <a href="#" title="LinkedIn">💼</a>
+                <a href="#" title="GitHub">💻</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+    <script src="utils.js"></script>
+</body>
+</html>
